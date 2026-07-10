@@ -2,12 +2,13 @@
 This repo is the central hub for storing and organising my ML/DL and Data science project repos.
 
 ## To Do List
-- K-Nearest Neighbours Classifier
 - Decision Tree Classifier
 - Random Forest Classifier
 - Naive Bayes Classifier
 - Support Vector Machine
 - K-Means Clustering
+- XG-Boosting
+- Principal Component Analysis
 
 ## Best Projects
 
